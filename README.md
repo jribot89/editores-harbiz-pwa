@@ -1,7 +1,9 @@
-# Editores Harbiz v6.5.5
+# Editores Harbiz v6.5.6
 
-Versión vigente y base de uso aprobada por Juan. PDF con Sets combinado verticalmente por superserie y semana, SS y número centrados, Reps/Rec independientes. Conserva los cambios de 6.5.4 y la compatibilidad con JSON anteriores.
+Versión de uso habitual aprobada por Juan. Base 6.5.5 conservada en el historial. Interfaz simplificada, comprobaciones automáticas y borradores con eliminación confirmada y migración a carpeta normal de Drive. PDF y contrato JSON conservados.
 
-Actualizar con «Guardar y actualizar» sin borrar datos del navegador. Los borradores de producción se conservan; los del entorno de pruebas se trasladan con exportación/importación JSON.
+Actualizar con «Guardar y actualizar». No borrar datos del navegador. La migración real requiere volver a autorizar Google con drive.file. Drive/OAuth se probaron mediante simulación; no se eliminaron borradores reales.
 
-Sin bibliotecas privadas ni datos de clientes en GitHub. Historial conservado. Importar o validar nunca crea ni asigna entrenamientos en Harbiz.
+[Guía](Guia-v6.5.6.md) · [Informe](Informe-v6.5.6.md)
+
+Sin bibliotecas privadas, datos de clientes ni credenciales. Importar o validar nunca crea ni asigna entrenamientos en Harbiz.

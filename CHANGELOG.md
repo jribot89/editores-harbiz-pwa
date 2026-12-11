@@ -1,36 +1,24 @@
-# Versión vigente: 6.5.5
+# v6.5.6
 
-Publicada con aprobación expresa de Juan el 11 de diciembre de 2026.
+- Simplificación de Programas y Workouts; Abrir programa/workout con comprobación del editor.
+- Validación, resolución de IDs y vista de compatibilidad integradas en indicadores y exportación.
+- Gestión individual/múltiple de borradores con confirmación, marcas persistentes y cola sin conexión.
+- Migración verificada a carpeta normal de Drive con drive.file y papelera; respaldos antiguos conservados.
+- Protección contra reaparición y guardados automáticos atrasados de borradores eliminados.
+- PDF 6.5.5 conservado; service worker y versiones actualizados.
 
-Sets combinado verticalmente por superserie en PDF de programas y workouts. SS y número centrados en la celda completa, sin líneas interiores. Reps/Rec y semanas individuales sin combinar. Nueve PDF verificados en Chromium. Incluye la base 6.5.4: PDF compacto, fuente global, bloques nativos Harbiz y límite de 25 contando encabezados. Se conservan borradores, bibliotecas privadas y el historial.
+# Historial
 
-## Historial anterior
+## 6.5.2 - SS por bloques, revisión pendiente de aprobación
 
-# Versión vigente: 6.5.2
+Basada en 6.5.1. Individual/SS en filas, rondas comunes con series individuales originales, descansos por ejercicio, PDF con contenedores semanales, JSON contrato 3 y revisión de compatibilidad. Duplicación completa independiente de sesiones y programador semanal cronológico con IDs estables, repeticiones, orden por día y pendientes. Caché blockss3.
 
-Publicada el 11 de diciembre de 2026 con aprobación expresa de Juan. Base actual de uso y desarrollo.
+No se ha publicado. Se mantienen los tres editores, bibliotecas y borradores privados, sincronización, validación, funcionamiento sin conexión y diseño corporativo. El selector de ejercicios es el aprobado en 6.5.1.
 
-- SS por bloques, configuración independiente y propagación por semanas.
-- Duplicación profunda de sesiones con IDs internos nuevos y IDs de ejercicios originales.
-- Programador semanal ordenado del día 1 al 7, sesiones repetidas y pendientes identificadas.
-- PDF y JSON coherentes con el calendario; contrato JSON 3 compatible con anteriores.
-- Selector móvil aprobado de 6.5.1 conservado.
-- Caché con descarga versionada e integridad de versión antes de sustituir la copia válida.
-- Prueba de actualización 6.5.1 → 6.5.2 con borrador, ID original y anotación EQI conservados, y recarga offline.
-- Sin datos privados ni bibliotecas de clientes en GitHub. Versiones anteriores conservadas en el historial.
+## 6.5.1 - versión definitiva publicada
 
-## Historial anterior
+Aprobada por Juan y vigente en la PWA habitual. Se conserva íntegra como respaldo y base de esta revisión.
 
-# Historial de versiones
+## Revisión anterior llamada 6.5.2 - descartada
 
-## 6.5.1 — definitiva, 11 de diciembre de 2026
-
-Aprobada tras la comprobación de Juan en móvil. Mantiene el desplegable junto al ejercicio, con selección táctil que conserva nombre e ID. Base vigente para futuras versiones. Se mantienen los tres editores, semanas, agrupaciones, JSON, PDF, bibliotecas y borradores.
-
-## 6.5.2 — descartada
-
-Panel móvil independiente probado y funcional, descartado por preferencia del usuario. No se mantiene como versión activa. Su commit continúa en el historial del repositorio de pruebas.
-
-## 6.5 / 6.4 / 6.3
-
-Versiones anteriores conservadas en los respaldos entregados y en el historial disponible. La publicación definitiva sustituye a la 6.3 en la dirección habitual, sin borrar datos locales ni cambiar el almacenamiento privado de Drive.
+El panel móvil independiente se descartó por preferencia del usuario. No forma parte de este desarrollo. El nuevo trabajo vuelve a partir de 6.5.1, según la solicitud posterior de Juan. El historial de Git se conserva.
