@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Editores Harbiz v6.3",
+  "name": "Editores Harbiz v6.5.1",
   "short_name": "Harbiz Élite",
   "lang": "es",
   "start_url": "./",
@@ -19,5 +19,18 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/json": [
+          ".json"
+        ]
+      }
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  }
 }
