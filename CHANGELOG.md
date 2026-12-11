@@ -1,3 +1,11 @@
+# Versión vigente: 6.5.5
+
+Publicada con aprobación expresa de Juan el 11 de diciembre de 2026.
+
+Sets combinado verticalmente por superserie en PDF de programas y workouts. SS y número centrados en la celda completa, sin líneas interiores. Reps/Rec y semanas individuales sin combinar. Nueve PDF verificados en Chromium. Incluye la base 6.5.4: PDF compacto, fuente global, bloques nativos Harbiz y límite de 25 contando encabezados. Se conservan borradores, bibliotecas privadas y el historial.
+
+## Historial anterior
+
 # Versión vigente: 6.5.2
 
 Publicada el 11 de diciembre de 2026 con aprobación expresa de Juan. Base actual de uso y desarrollo.

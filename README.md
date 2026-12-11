@@ -1,11 +1,7 @@
-# Editores Harbiz v6.5.2
+# Editores Harbiz v6.5.5
 
-Versión vigente y base de trabajo, aprobada por Juan. Publicación de producción desde la misma base de código validada en pruebas.
+Versión vigente y base de uso aprobada por Juan. PDF con Sets combinado verticalmente por superserie y semana, SS y número centrados, Reps/Rec independientes. Conserva los cambios de 6.5.4 y la compatibilidad con JSON anteriores.
 
-Incluye SS por bloques y semanas, duplicación completa e independiente de sesiones, ordenación del programador por días 1–7 y contrato JSON 3 compatible con versiones anteriores. Conserva el selector móvil aprobado de 6.5.1.
+Actualizar con «Guardar y actualizar» sin borrar datos del navegador. Los borradores de producción se conservan; los del entorno de pruebas se trasladan con exportación/importación JSON.
 
-Actualizar con «Guardar y actualizar». Los namespaces de almacenamiento y borradores de producción se conservan; los borradores del entorno de pruebas se trasladan mediante exportación/importación JSON.
-
-No se incluyen bibliotecas privadas ni datos de clientes. Importar o validar JSON no crea ni asigna entrenamientos en Harbiz. Historial de versiones conservado en Git.
-
-177 comprobaciones automatizadas y comprobación real del almacenamiento de una SS temporal en Harbiz (sin asignar a clientes). Temporizador e iOS/macOS físicos pendientes de verificación.
+Sin bibliotecas privadas ni datos de clientes en GitHub. Historial conservado. Importar o validar nunca crea ni asigna entrenamientos en Harbiz.
