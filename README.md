@@ -1,11 +1,11 @@
-# Editores Harbiz v6.5.1
+# Editores Harbiz v6.5.2
 
-Versión definitiva aprobada por Juan Ribot el 11 de diciembre de 2026. Base vigente para los próximos desarrollos.
+Versión vigente y base de trabajo, aprobada por Juan. Publicación de producción desde la misma base de código validada en pruebas.
 
-PWA: https://jribot89.github.io/editores-harbiz-pwa/
+Incluye SS por bloques y semanas, duplicación completa e independiente de sesiones, ordenación del programador por días 1–7 y contrato JSON 3 compatible con versiones anteriores. Conserva el selector móvil aprobado de 6.5.1.
 
-Incluye los tres editores, agrupaciones explícitas por semana, JSON versionado, validación, PDF, bibliotecas y borradores privados en Google Drive. Mantiene el selector desplegable de ejercicios aprobado en móvil y ordenador. Importar o validar nunca crea ni asigna entrenamientos en Harbiz.
+Actualizar con «Guardar y actualizar». Los namespaces de almacenamiento y borradores de producción se conservan; los borradores del entorno de pruebas se trasladan mediante exportación/importación JSON.
 
-La versión 6.5.2 se descarta como versión activa. Se conserva el historial de Git y los borradores. Para recibir la actualización, recargar con conexión y pulsar **Guardar y actualizar** cuando aparezca el aviso; comprobar **v6.5.1** en la cabecera. No borrar datos del navegador.
+No se incluyen bibliotecas privadas ni datos de clientes. Importar o validar JSON no crea ni asigna entrenamientos en Harbiz. Historial de versiones conservado en Git.
 
-El entorno de pruebas tiene almacenamiento separado: los borradores de pruebas se trasladan mediante exportación/importación JSON a la PWA habitual. Ninguna biblioteca privada ni dato de cliente forma parte del repositorio.
+177 comprobaciones automatizadas y comprobación real del almacenamiento de una SS temporal en Harbiz (sin asignar a clientes). Temporizador e iOS/macOS físicos pendientes de verificación.

@@ -1,3 +1,18 @@
+# Versión vigente: 6.5.2
+
+Publicada el 11 de diciembre de 2026 con aprobación expresa de Juan. Base actual de uso y desarrollo.
+
+- SS por bloques, configuración independiente y propagación por semanas.
+- Duplicación profunda de sesiones con IDs internos nuevos y IDs de ejercicios originales.
+- Programador semanal ordenado del día 1 al 7, sesiones repetidas y pendientes identificadas.
+- PDF y JSON coherentes con el calendario; contrato JSON 3 compatible con anteriores.
+- Selector móvil aprobado de 6.5.1 conservado.
+- Caché con descarga versionada e integridad de versión antes de sustituir la copia válida.
+- Prueba de actualización 6.5.1 → 6.5.2 con borrador, ID original y anotación EQI conservados, y recarga offline.
+- Sin datos privados ni bibliotecas de clientes en GitHub. Versiones anteriores conservadas en el historial.
+
+## Historial anterior
+
 # Historial de versiones
 
 ## 6.5.1 — definitiva, 11 de diciembre de 2026
