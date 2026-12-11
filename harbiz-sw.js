@@ -1,4 +1,4 @@
-const CACHE='harbiz-shell-v6.2-20261210';
+const CACHE='harbiz-shell-v6.3-20261211';
 const SHELL=['./','./index.html','./harbiz.webmanifest','./harbiz-icon-192.png','./harbiz-icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('harbiz-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
