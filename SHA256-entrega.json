@@ -1,18 +1,18 @@
 {
-  "Informe-v6.5.7.md": {
-    "bytes": 4939,
-    "sha256": "5d863503eb36580737ef3b961d1d5e19c2b74ebc1e2518d8c0d1d3c190a6495c"
+  "Informe-v6.5.8.md": {
+    "bytes": 5042,
+    "sha256": "1580453c27f175c260888fdcceb944acf756154897db1ec8663d79c36beecacc"
   },
-  "Guia-v6.5.7.md": {
-    "bytes": 1770,
-    "sha256": "1a1b568e44672a929b289598b211996149fcf29ad663f467bf9429f47cadff01"
+  "Guia-v6.5.8.md": {
+    "bytes": 2414,
+    "sha256": "4cef664f53806b3de4a628616d0d68ca350813dbab6d94aa3804cde823c43682"
   },
-  "Editores-Harbiz-v6.5.7-PWA.zip": {
-    "bytes": 3509384,
-    "sha256": "e6ae2a6cc639249d5ba0c7bc0fdfd4be3a4b2f5888472c8751516eb2722ea588"
+  "Editores-Harbiz-v6.5.8.html": {
+    "bytes": 505331,
+    "sha256": "0a8a3231c926df05555a1e026730ec43bb99b4035691d5ff1231662e44348589"
   },
-  "Editores-Harbiz-v6.5.7.html": {
-    "bytes": 497977,
-    "sha256": "b37ad1699b159a565d40982ece00522aa4c953aa20dda5162f374ad481bdd1da"
+  "Editores-Harbiz-v6.5.8-PWA.zip": {
+    "bytes": 3781617,
+    "sha256": "ebe849d8bd4d57289831bc8f7e292103f192a8473b003d260378ae060740594c"
   }
 }

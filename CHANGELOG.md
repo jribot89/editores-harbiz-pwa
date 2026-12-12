@@ -1,3 +1,11 @@
+# v6.5.8
+
+- Navegación rápida Tab/Mayús+Tab por campos visibles de Programas y Workouts.
+- Selección de contenido, foco azul y desplazamiento automático.
+- Acceso a auxiliares con Alt+Enter y regreso mediante Escape.
+- Nuevas filas, semanas y sesiones compatibles; sin cambios de JSON/Harbiz/PDF.
+- Versión y caché actualizadas, con almacenamiento anterior conservado.
+
 # v6.5.7
 
 - Contador automático visual de series por sesión y semana.

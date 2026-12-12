@@ -1,9 +1,11 @@
-# Editores Harbiz v6.5.7
+# Editores Harbiz v6.5.8
 
-Versión de uso habitual aprobada por Juan. Contador visual automático de series por sesión y semana. Suma individuales y rondas por miembros activos en SS; valores ambiguos indican parcial. JSON, borradores, Harbiz y PDF sin datos adicionales.
+Versión de uso autorizada por Juan tras superar las pruebas disponibles. Navegación rápida mediante Tab y Mayús+Tab en Programas y Workouts, selección de contenido, foco azul y desplazamiento automático. Alt+Enter permite utilizar controles auxiliares; Escape vuelve a la edición rápida.
 
-Actualizar con «Guardar y actualizar», sin borrar los datos del navegador. Se conservan las claves de almacenamiento, la sincronización y el historial.
+Base publicada: 6.5.7. Claves de almacenamiento, borradores, bibliotecas y sincronización conservados. No se modifican el contrato JSON ni la integración Harbiz. PDF y contador de series conservados.
 
-[Guía](Guia-v6.5.7.md) · [Informe](Informe-v6.5.7.md)
+[Guía de teclado](Guia-v6.5.8.md) · [Informe](Informe-v6.5.8.md)
+
+Pruebas de teclado automatizadas en Chromium con perfiles Mac/móvil emulados; no se ha verificado hardware físico macOS/iPad/iPhone ni Safari. Actualiza con «Guardar y actualizar», sin borrar los datos del navegador.
 
 Sin bibliotecas privadas, datos de clientes ni credenciales.
