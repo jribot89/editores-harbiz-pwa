@@ -13,4 +13,3 @@ Subir el contenido de esta carpeta a la raíz del repositorio. Mantener la direc
 La versión y la caché son nuevas; el ID, el alcance y las claves de almacenamiento se mantienen. Aceptar «Guardar y actualizar» cuando aparezca. No borrar datos del sitio para actualizar.
 
 Consulta `Guia-v6.5.11.md` e `Informe-v6.5.11.md` para las pruebas, límites y relación de archivos. No incluir bibliotecas, clientes, borradores o credenciales privados en el repositorio.
-

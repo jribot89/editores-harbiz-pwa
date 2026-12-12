@@ -1,3 +1,17 @@
+# v6.5.11
+
+- Programador global: semanas en filas y siete días en columnas, con etiquetas fijas y desplazamiento interno.
+- Tarjetas, menús accesibles, movimientos de apariciones entre días/semanas y resolución explícita de conflictos de cargas.
+- Duplicación semanal independiente y eliminación por aparición, semana o programa, con Deshacer protegido.
+- Prioridades por sesión/semana/día y sincronización inmediata con los editores, sin propagación de acciones del calendario.
+- PDF, JSON, bibliotecas, borradores y flujo de Drive conservados; versión/caché nuevas sin cambiar la identidad de la PWA.
+- Entrega para publicación manual por Juan. No se realizan escrituras en GitHub sin petición expresa.
+
+# v6.5.9
+
+- Correcciones de orden PDF y exportación JSON; normalización de descansos sin activar semanas inactivas.
+- Prioridad independiente por día y semana, con sincronización bidireccional y distribución compacta horizontal.
+
 # v6.5.8
 
 - Navegación rápida Tab/Mayús+Tab por campos visibles de Programas y Workouts.
