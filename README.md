@@ -1,9 +1,9 @@
-# Editores Harbiz v6.5.6
+# Editores Harbiz v6.5.7
 
-Versión de uso habitual aprobada por Juan. Base 6.5.5 conservada en el historial. Interfaz simplificada, comprobaciones automáticas y borradores con eliminación confirmada y migración a carpeta normal de Drive. PDF y contrato JSON conservados.
+Versión de uso habitual aprobada por Juan. Contador visual automático de series por sesión y semana. Suma individuales y rondas por miembros activos en SS; valores ambiguos indican parcial. JSON, borradores, Harbiz y PDF sin datos adicionales.
 
-Actualizar con «Guardar y actualizar». No borrar datos del navegador. La migración real requiere volver a autorizar Google con drive.file. Drive/OAuth se probaron mediante simulación; no se eliminaron borradores reales.
+Actualizar con «Guardar y actualizar», sin borrar los datos del navegador. Se conservan las claves de almacenamiento, la sincronización y el historial.
 
-[Guía](Guia-v6.5.6.md) · [Informe](Informe-v6.5.6.md)
+[Guía](Guia-v6.5.7.md) · [Informe](Informe-v6.5.7.md)
 
-Sin bibliotecas privadas, datos de clientes ni credenciales. Importar o validar nunca crea ni asigna entrenamientos en Harbiz.
+Sin bibliotecas privadas, datos de clientes ni credenciales.

@@ -1,3 +1,10 @@
+# v6.5.7
+
+- Contador automático visual de series por sesión y semana.
+- SS contabilizada por rondas y ejercicios activos; valores especiales marcados como parcial.
+- JSON, borradores, Harbiz y PDF sin datos adicionales.
+- Actualización de versión y caché; publicación solo en pruebas.
+
 # v6.5.6
 
 - Simplificación de Programas y Workouts; Abrir programa/workout con comprobación del editor.
