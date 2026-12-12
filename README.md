@@ -1,11 +1,16 @@
-# Editores Harbiz v6.5.8
+# Editores Harbiz v6.5.11
 
-Versión de uso autorizada por Juan tras superar las pruebas disponibles. Navegación rápida mediante Tab y Mayús+Tab en Programas y Workouts, selección de contenido, foco azul y desplazamiento automático. Alt+Enter permite utilizar controles auxiliares; Escape vuelve a la edición rápida.
+Programas, Workouts y ejercicios con bibliotecas privadas, borradores locales, sincronización con Drive y exportación PDF/JSON. La versión incorpora el programador global por semanas y días, movimientos con resolución de cargas, duplicación de apariciones y eliminación con Deshacer.
 
-Base publicada: 6.5.7. Claves de almacenamiento, borradores, bibliotecas y sincronización conservados. No se modifican el contrato JSON ni la integración Harbiz. PDF y contador de series conservados.
+Preparada para publicación **manual por Juan**. El asistente no publicará ni escribirá en GitHub sin una petición expresa, tampoco en futuras actualizaciones.
 
-[Guía de teclado](Guia-v6.5.8.md) · [Informe](Informe-v6.5.8.md)
+## Publicar
 
-Pruebas de teclado automatizadas en Chromium con perfiles Mac/móvil emulados; no se ha verificado hardware físico macOS/iPad/iPhone ni Safari. Actualiza con «Guardar y actualizar», sin borrar los datos del navegador.
+Subir el contenido de esta carpeta a la raíz del repositorio. Mantener la dirección https://jribot89.github.io/editores-harbiz-pwa/ y los archivos históricos. No es necesario borrar versiones anteriores.
 
-Sin bibliotecas privadas, datos de clientes ni credenciales.
+## Actualización de la PWA
+
+La versión y la caché son nuevas; el ID, el alcance y las claves de almacenamiento se mantienen. Aceptar «Guardar y actualizar» cuando aparezca. No borrar datos del sitio para actualizar.
+
+Consulta `Guia-v6.5.11.md` e `Informe-v6.5.11.md` para las pruebas, límites y relación de archivos. No incluir bibliotecas, clientes, borradores o credenciales privados en el repositorio.
+
