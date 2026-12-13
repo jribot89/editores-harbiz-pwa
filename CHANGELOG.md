@@ -1,3 +1,16 @@
+# v6.9.0 — candidata 6.9.0-library1 · 13/12/2026
+
+- Clasificación múltiple, etiquetas, favoritos, últimos usos e índice ligero.
+- Combinación de sesiones, selección de semanas/posición, vista previa, sustitución confirmada y deshacer.
+- Bibliotecas de bloques y programas; progresiones y correspondencia de semanas.
+- Circuitos nativos, rondas y descansos conservados en edición/JSON/PDF.
+- Historial, comparación, recuperación, protección y resolución de conflictos.
+- Cola duradera, control de revisiones, ETag/If-Match y preservación de originales 6.6.
+- Dos pestañas principales; Ejercicios permanece en Herramientas.
+- Candidata sin publicación; validaciones reales pendientes detalladas en informe.
+
+---
+
 # v6.6.0 — candidata 6.6.0-templates1 · 13/12/2026
 
 - Biblioteca de plantillas independientes y categorías dinámicas con caché y sincronización Drive por revisión.

@@ -1,9 +1,9 @@
-# Configuración de la candidata v6.6.0
+# Configuración v6.9.0
 
-Se reutiliza Configuración → ID de cliente OAuth de la app. El ID de cliente es público; nunca introduzcas un secreto de cliente ni un token. La sesión se autoriza con la cuenta laboral propietaria del archivo ancla existente.
+Se utiliza la conexión de Google Drive existente y la cuenta laboral verificada mediante su archivo ancla. El ID de cliente OAuth es público; no introducir secretos ni tokens. No se necesita una segunda conexión para las nuevas bibliotecas.
 
-Drive no funciona desde file://. Para probar en Mac con Python instalado, abre Terminal en esta carpeta y ejecuta `python3 -m http.server 8765`; después abre http://localhost:8765. No expongas ese servidor a Internet. Para iPhone, utiliza un despliegue HTTPS de pruebas autorizado, separado de la versión de uso.
+Drive no funciona desde file://. Con Python disponible, se puede servir esta carpeta localmente con `python3 -m http.server 8765` y abrir http://localhost:8765, origen previsto en la configuración existente. Para iPhone utilizar HTTPS autorizado. La primera consulta sin conexión solo dispone de lo previamente guardado o descargado.
 
-La candidata apunta a la carpeta existente Plantillas Workouts. No cambia carpetas de clientes ni crea otra carpeta de plantillas. Los alcances de autorización siguen siendo los existentes; la escritura real sobre la carpeta y ETag/If-Match necesitan validación.
+Las cuatro carpetas se comprobaron y sus IDs están incorporados. Las bibliotecas de clientes/ejercicios mantienen la configuración anterior y sus controles manuales. Los permisos reales de drive.file y ETag por CORS necesitan validación en la PWA. Un fallo no se presenta como sincronización correcta.
 
-Clientes y ejercicios mantienen sus ID de archivo de Drive configurados y solo se actualizan manualmente. Las comprobaciones automáticas se limitan a borradores y plantillas. Consulta la guía y el informe antes de conectar datos reales.
+No sustituir la versión de uso mientras queden validaciones pendientes. Consultar la guía para copias, pruebas y actualización.

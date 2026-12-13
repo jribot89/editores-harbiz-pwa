@@ -1,9 +1,7 @@
-# Editores Harbiz v6.6.0 — candidata
+# Editores Harbiz v6.9.0 — candidata
 
-Biblioteca de plantillas de Workouts, categorías personalizadas e inserción mediante copias independientes. Base verificada: v6.5.12-panels3.
+Biblioteca avanzada: Workouts, bloques, programas, progresiones, clasificación múltiple, etiquetas, favoritos, uso e historial. Base actual de GitHub: v6.6.0, que incluye panels3.
 
-**No publicada.** Falta validar OAuth/escritura reales de Drive, intercambio macOS/iPhone, Safari y actualización PWA instalada. No sustituir todavía la versión de uso.
+No publicada. Faltan OAuth/Drive desde la PWA, Safari/macOS, iPhone físicos y actualización instalada. Los resultados y límites están en Informe-v6.9.0.md; la guía explica el uso y la validación personal.
 
-Abre index.html para probar localmente. Google Drive necesita HTTPS o localhost autorizado. Consulta Guia-v6.6.0.md, Informe-v6.6.0.md y DOCUMENTACION-TECNICA.md.
-
-Los archivos de ejecución son index.html, harbiz-sw.js, harbiz.webmanifest y los dos iconos. Al aprobar la actualización, publicar solo el contenido de esta carpeta, conservando las copias anteriores y sin borrar IndexedDB. Las bibliotecas de clientes/ejercicios solo se actualizan manualmente.
+Publicar únicamente el contenido de esta carpeta cuando se apruebe. No borrar IndexedDB. No subir copias anteriores ni fuentes de desarrollo como parte del sitio. Clientes y ejercicios solo se actualizan manualmente.
