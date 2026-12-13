@@ -1,3 +1,18 @@
+# Revisión 6.5.12-panels3
+
+Ordenación física de paneles, también vacíos, e inserción de ejercicios por ID corregidas. Publicación manual; almacenamiento Drive real pendiente de validar.
+
+# Revisión 6.5.12-habitual2
+
+Sincronización de días habituales, excepciones semanales, prioridades, calendario y orden del editor corregida. Publicación manual; Drive real pendiente de validación.
+
+# v6.5.12
+
+- Orden cronológico de secciones sin modificar la identidad ni el orden interno de los datos.
+- Privacidad de descripción PDF comprobada; nombres JSON conservados.
+- Adaptador de archivos activos por cliente, revisiones de seguridad e índice externo.
+- Drive real, homónimos, concurrencia y permisos entre aplicaciones: consultar límites del informe.
+
 # v6.5.11
 
 - Programador global: semanas en filas y siete días en columnas, con etiquetas fijas y desplazamiento interno.

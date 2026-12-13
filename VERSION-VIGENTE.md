@@ -1,5 +1,11 @@
-# Versión de uso habitual
+# Revisión 6.5.12-panels3
 
-Editores Harbiz v6.5.11, revisión `6.5.11-global1`.
+Ordenación física de paneles, también vacíos, e inserción de ejercicios por ID corregidas. Publicación manual; almacenamiento Drive real pendiente de validar.
 
-Referencia preparada para la publicación manual por Juan. La entrega del asistente no publica ni modifica GitHub. Consultar el informe y la guía de esta versión para las pruebas realizadas y las verificaciones físicas pendientes.
+# Revisión 6.5.12-habitual2
+
+Sincronización de días habituales, excepciones semanales, prioridades, calendario y orden del editor corregida. Publicación manual; Drive real pendiente de validación.
+
+# Versión preparada
+
+Editores Harbiz v6.5.12 — 6.5.12-clientdrive1. Candidata sin publicación automática; el almacenamiento Drive requiere validación real.
