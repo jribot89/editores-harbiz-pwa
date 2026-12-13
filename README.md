@@ -1,13 +1,9 @@
-# Revisión 6.5.12-panels3
+# Editores Harbiz v6.6.0 — candidata
 
-Ordenación física de paneles, también vacíos, e inserción de ejercicios por ID corregidas. Publicación manual; almacenamiento Drive real pendiente de validar.
+Biblioteca de plantillas de Workouts, categorías personalizadas e inserción mediante copias independientes. Base verificada: v6.5.12-panels3.
 
-# Revisión 6.5.12-habitual2
+**No publicada.** Falta validar OAuth/escritura reales de Drive, intercambio macOS/iPhone, Safari y actualización PWA instalada. No sustituir todavía la versión de uso.
 
-Sincronización de días habituales, excepciones semanales, prioridades, calendario y orden del editor corregida. Publicación manual; Drive real pendiente de validación.
+Abre index.html para probar localmente. Google Drive necesita HTTPS o localhost autorizado. Consulta Guia-v6.6.0.md, Informe-v6.6.0.md y DOCUMENTACION-TECNICA.md.
 
-# Editores Harbiz v6.5.12
-
-Candidata de revisión: orden cronológico del editor, privacidad PDF y adaptador de borradores por cliente en Drive. El nuevo almacenamiento requiere validación real de OAuth y concurrencia. Consulta el informe y la guía antes de utilizar programas reales.
-
-Publicación manual exclusiva de Juan, salvo petición expresa al asistente. Subir el contenido de publicar a la raíz; conservar el historial y las versiones anteriores.
+Los archivos de ejecución son index.html, harbiz-sw.js, harbiz.webmanifest y los dos iconos. Al aprobar la actualización, publicar solo el contenido de esta carpeta, conservando las copias anteriores y sin borrar IndexedDB. Las bibliotecas de clientes/ejercicios solo se actualizan manualmente.

@@ -1,11 +1,9 @@
-# Revisión 6.5.12-panels3
+# Estado de versión
 
-Ordenación física de paneles, también vacíos, e inserción de ejercicios por ID corregidas. Publicación manual; almacenamiento Drive real pendiente de validar.
+- Candidata preparada: **6.6.0**, revisión **6.6.0-templates1**.
+- Base de main verificada: **6.5.12-panels3**.
+- Publicación de 6.6.0: **no realizada**.
+- Cambio de versión de uso: **no realizado**.
+- Pendiente: Drive real desde PWA, macOS/iPhone físicos, Safari, instalación/actualización y comprobación del servicio en GitHub Pages.
 
-# Revisión 6.5.12-habitual2
-
-Sincronización de días habituales, excepciones semanales, prioridades, calendario y orden del editor corregida. Publicación manual; Drive real pendiente de validación.
-
-# Versión preparada
-
-Editores Harbiz v6.5.12 — 6.5.12-clientdrive1. Candidata sin publicación automática; el almacenamiento Drive requiere validación real.
+Este archivo registra una entrega de revisión; no declara que la candidata esté desplegada.

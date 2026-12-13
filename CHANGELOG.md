@@ -1,3 +1,14 @@
+# v6.6.0 — candidata 6.6.0-templates1 · 13/12/2026
+
+- Biblioteca de plantillas independientes y categorías dinámicas con caché y sincronización Drive por revisión.
+- Inserción desde el programador y sesiones vacías; extracción por semana y copias profundas.
+- Diálogos de búsqueda, edición, importación/exportación y conflictos.
+- Vídeos portables en PDF y actualización de selectores de prioridad al activar sesiones.
+- Clientes y ejercicios solo bajo actualización manual.
+- Shell/caché/manifest actualizados. Candidata sin publicación; Drive real y dispositivos físicos pendientes.
+
+---
+
 # Revisión 6.5.12-panels3
 
 Ordenación física de paneles, también vacíos, e inserción de ejercicios por ID corregidas. Publicación manual; almacenamiento Drive real pendiente de validar.
