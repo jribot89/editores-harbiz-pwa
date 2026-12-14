@@ -1,3 +1,11 @@
+# v6.9.1-drive2 — candidata
+
+Corrección de identidad, actualización y separación de borradores y exportaciones en Drive. Se conservan todas las mejoras pdf1. Validación OAuth/dispositivos pendiente.
+
+# v6.9.1 — candidata
+
+Vaciado semanal seguro compartido, fronteras de herencia completas y deshacer; PDF por aparición semanal en A4 vertical; fondos por bloque y enlaces dinámicos. No publicada; validación física/Drive pendiente.
+
 # v6.9.0 — candidata 6.9.0-library1 · 13/12/2026
 
 - Clasificación múltiple, etiquetas, favoritos, últimos usos e índice ligero.
