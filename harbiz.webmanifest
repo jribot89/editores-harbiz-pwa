@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Editores Harbiz v6.9.1",
+  "name": "Editores Harbiz v6.10.0",
   "short_name": "Harbiz Élite",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f2f6fa",
-  "theme_color": "#064658",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
   "icons": [
     {
       "src": "harbiz-icon-192.png",

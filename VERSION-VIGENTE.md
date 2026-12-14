@@ -1,3 +1,7 @@
-# Estado
+# Estado de versión
 
-6.9.1-drive2 candidata, no publicada. Base local: 6.9.1-pdf1. Caché harbiz-shell-v6.9.1-20261214-drive2. Validación Drive real/Safari/iPhone pendiente.
+Candidata preparada: **6.10.0-rc2** (comercial 6.10.0). No publicada.
+
+Base publicada verificada: **6.9.1-drive2**. Esta entrega no cambia por sí misma la versión de uso. No marcar como estable hasta completar OAuth/CORS/ETag desde PWA, pruebas de dispositivos reales, aprobación de Juan y verificación del servicio de GitHub Pages.
+
+Caché candidata: `harbiz-shell-v6.10.0-20261214-rc2@<ruta>`.

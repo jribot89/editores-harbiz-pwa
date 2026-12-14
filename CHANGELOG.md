@@ -1,3 +1,9 @@
+# Historial de versiones
+
+## v6.10.0-rc2 — 14/12/2026 — Candidata sin publicar
+
+Borradores distribuidos y autoguardado; finalización JSON/plantilla verificada; PDF Drive; conflictos y recuperación; teclado por grupos; identidad oscura y bloques A–Z; calendario real. Se conservan herencia segura, paneles y bibliotecas. Validación PWA OAuth y dispositivos reales pendiente. Véase Informe-v6.10.0.md.
+
 # v6.9.1-drive2 — candidata
 
 Corrección de identidad, actualización y separación de borradores y exportaciones en Drive. Se conservan todas las mejoras pdf1. Validación OAuth/dispositivos pendiente.
