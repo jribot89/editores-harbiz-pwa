@@ -1,3 +1,7 @@
+# v6.10.1-rc1 — 15/12/2026 — Candidata
+
+Colas independientes con prioridad al activo, errores por operación, token vigente, timeout/reintentos limitados, diagnóstico, tipografía Inter offline y tema claro. PDF oscuro conservado byte a byte. OAuth PWA/iOS real pendientes. No publicada.
+
 # Historial de versiones
 
 ## v6.10.0-rc2 — 14/12/2026 — Candidata sin publicar

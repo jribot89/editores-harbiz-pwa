@@ -1,45 +1,27 @@
-# Documentación técnica — v6.10.0-rc2
+# Documentación técnica — v6.10.1-rc1
 
-## Construcción
+Desde `desarrollo`, ejecutar `python work6101/build.py`. El constructor usa exclusivamente el HTML v6.10.0 publicado verificado, los módulos de esta revisión y el shell respaldado. No depende de work610 de la sesión original para construir. La ejecución pública necesita únicamente el HTML y shell PWA; no requiere Node/Python.
 
-Desde el directorio `desarrollo`, `python work610/build.py` reconstruye el HTML a partir de la copia 6.9.1 y módulos incrementales. Los scripts originales extraídos se conservan como soporte de las transformaciones; no sustituir únicamente una extracción HTML esperando que el build la lea. El constructor mantiene el payload JSON de los iframes separado al transformar el PDF.
+## Módulos
 
-En el paquete de desarrollo la ruta original `work610/` se conserva dentro de `desarrollo/work610/`: ejecuta desde `desarrollo` con `python work610/build.py`. Genera `entregar610` dentro de ese directorio. Los tests tienen sus rutas de sesión originales y requieren ajustar la ruta absoluta antes de ejecutarlos en otra máquina. Dependencias de verificación: Node, Playwright, Chromium, Python, PyMuPDF y Pillow; no se necesitan para usar la aplicación.
+- `network.js`: autorización previa, máximo 20 s con AbortController, lectura de cuerpo y errores HTTP estructurados. No guarda tokens.
+- `sync.js`: cola activa independiente, otros borradores, recuperación, eliminaciones y plantilla; log persistente por operación, reintentos y diagnóstico. Serialización previa por archivo conservada. Exportación/PDF/limpieza instrumentados preservando contratos de error.
+- `ui.css`: variables UI, tipografía y componentes; los 26 colores de bloques se conservan en HarbizVisual610 del motor base.
+- `ui.js`: auditoría CSSOM/inline de shell/iframes y componentes dinámicos, aplicación del tema y cabecera. Excluye la hoja nueva y no modifica las funciones de canvas PDF.
+- `build.py`: transformaciones focalizadas de la base, asociación de carpetas normalizada, OAuth/GIS, aislamiento de outbox y versiones.
 
-## Fuentes
+## Estado persistente
 
-| Archivo en desarrollo/work610 | Responsabilidad |
-| --- | --- |
-| build.py | Composición y parches de compatibilidad |
-| pdfpatch.py | Transformación del renderizador y editor incrustados |
-| visual.js | Paleta A–Z única, tema y agrupación visual |
-| navigation.js | Secuencia Tab/Intro y foco |
-| model.js | Normalización de códigos |
-| calendar.js | Calendario UTC de semanas naturales y enlaces |
-| storage.js | Ciclo borrador/final/PDF, carpetas, estados y finalización |
-| conflicts.js | Revisión que muestra el editor, recuperación y elección de borrador |
-| tools.js | Copia y vaciado selectivo |
-| drafts-ui.js | Filtros, recientes y reorganización |
-| template-edit.js | Fragmento fuente JS de apertura de edición |
+Se conservan IndexedDB, asociaciones `draft-stable691`, `export-stable691`, `pdf610`, biblioteca esquema 2 y JSON editor versión 3. Nuevos settings: `sync611-<operación>` para intentos/fechas/error; `migration-backup611` con instantánea de documentos/eliminaciones al actualizar; `cleanup611-<id>` para limpieza reintentable. El esquema funcional Harbiz no cambia.
 
-## Persistencia y sincronización
+Los trabajos running de una sesión anterior se recuperan como interrumpidos y pueden reintentarse con autorización. No se almacena el token en logs, JSON ni caché. El diagnóstico copiado oculta la cuenta y no incluye ejercicios ni cuerpos.
 
-IndexedDB previa conservada; settings por identidad para asociaciones `draft-stable691-`, `export-stable691-`, `pdf610-`, `editor-base610-` y `finalized610-`. El sufijo histórico 691 de ciertas claves se conserva para no romper asociaciones. La revisión local no depende del nombre visible. El contexto `_templateContext610` se utiliza solo para trabajo y clasificación.
+El índice remoto se recupera separadamente y con caché; el guardado activo no espera ese recorrido. El escritor estable busca dentro de la carpeta de destino, valida revisión/huella y conserva ID. Las eliminaciones usan ETag y verifican identidad/revisión. Sin ETag se registra precondición, no se elimina la protección.
 
-Las actualizaciones Drive usan PATCH por ID y validación If-Match/ETag. Creaciones con IDs reservados reducen duplicados ante respuesta incierta. JSON se verifica por lectura del cuerpo; PDF por SHA-256 binario. Las búsquedas de recuperación se restringen a la carpeta correcta y a la identidad/tipo. Se bloquean candidatos múltiples.
+El guardado utiliza debounce de 1,4 s; peticiones máximas de 20 s; tres intentos automáticos transitorios con espera progresiva. Las restricciones y conflictos requieren acción explícita. Los listeners focus/pageshow/visibility/online reanudan; no hay servicio permanente de fondo iOS.
 
-El índice de borradores usa metadatos y caché temporal de 30 s. No se descargan las librerías Harbiz automáticamente. Las categorías persistentes de biblioteca conservan sus IDs; carpetas clasificadas identificadas con `harbizCategory610`.
+## Verificación
 
-Las plantillas pendientes conservan `confirmed` con la última revisión confirmada; los buscadores de inserción la consultan en lugar del contenido de edición. Los cuerpos por revisión y el historial permiten recuperarla sin referencia compartida. Un borrador finalizado no se elimina hasta verificar definitivo y revisión vigente; una nueva modificación conserva su recuperación.
+Las suites son Node/Playwright con Chromium y fixtures sintéticos. API Drive en memoria para probar fallos deterministas. PyMuPDF/Pillow para documentos. Se incluyen package.json y scripts; las copias portables ajustan la ruta original al directorio de trabajo. Instalar dependencias de desarrollo antes de ejecutar. Algunas suites PDF de comparación requieren los ejemplos y el directorio baseline incluido.
 
-## Seguridad y actualización
-
-Los tokens siguen siendo de sesión y no se incorporan a estos archivos. El identificador OAuth público de la configuración previa no es un secreto. No se incluyen credenciales ni datos de los clientes en las pruebas sintéticas. Las comprobaciones reales de Drive utilizaron únicamente dos archivos técnicos retirados después.
-
-La caché del shell incluye la ruta; protege candidata y estable en subcarpetas diferentes. IndexedDB continúa compartida por origen: esto exige copias de prueba y cerrar la otra versión para comparar. El SW valida build y título antes de aceptar el shell. La activación no borra datos de usuario.
-
-## Compatibilidad
-
-Conservados modelos Harbiz/JSON y esquema 2 de biblioteca. Se mantienen los vaciados seguros: copias de valores efectivos y límites explícitos de herencia antes de modificar una semana. Deshacer restaura datos y fronteras. Colores no modifican SS/CIR. Plantillas insertadas se copian profundamente y reasignan IDs internos de edición conservando IDs de ejercicio Harbiz.
-
-Consulta el informe para pruebas y límites; OAuth/CORS/ETag PWA, instalación y dispositivos físicos están pendientes y no se declaran superados.
+Los resultados de Drive real son del conector, no del cliente OAuth publicado. No confundirlos con pruebas de iOS/PWA. Consulta Informe-v6.10.1.md para pendientes y recuperación.

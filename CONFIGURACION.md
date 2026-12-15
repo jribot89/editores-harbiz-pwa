@@ -1,9 +1,9 @@
-# Configuración v6.9.0
+# Configuración v6.10.1
 
-Se utiliza la conexión de Google Drive existente y la cuenta laboral verificada mediante su archivo ancla. El ID de cliente OAuth es público; no introducir secretos ni tokens. No se necesita una segunda conexión para las nuevas bibliotecas.
+Se conserva la conexión de Google Drive y la comprobación de cuenta laboral mediante el archivo ancla. El ID de cliente OAuth es público; nunca introducir secretos, contraseñas ni tokens. No se añade el permiso amplio drive ni una segunda conexión.
 
-Drive no funciona desde file://. Con Python disponible, se puede servir esta carpeta localmente con `python3 -m http.server 8765` y abrir http://localhost:8765, origen previsto en la configuración existente. Para iPhone utilizar HTTPS autorizado. La primera consulta sin conexión solo dispone de lo previamente guardado o descargado.
+Drive/OAuth y la instalación PWA no funcionan desde file://. Con Python puede servirse esta carpeta en http://localhost:8765; el iPhone necesita el origen HTTPS autorizado. Si GIS aún no está preparado, el primer toque lo carga y se pide pulsar Conectar Google nuevamente para abrir la autorización desde un gesto directo.
 
-Las cuatro carpetas se comprobaron y sus IDs están incorporados. Las bibliotecas de clientes/ejercicios mantienen la configuración anterior y sus controles manuales. Los permisos reales de drive.file y ETag por CORS necesitan validación en la PWA. Un fallo no se presenta como sincronización correcta.
+Se conservan las carpetas e IDs de v6.10.0. Se verificó Clientes y Programas y un ensayo técnico de archivos mediante el conector laboral. Esto no sustituye la validación del cliente OAuth de la PWA, sus permisos por archivo y ETag/CORS. Las librerías Harbiz mantienen la actualización manual.
 
-No sustituir la versión de uso mientras queden validaciones pendientes. Consultar la guía para copias, pruebas y actualización.
+Sincronización incluye diagnóstico y reintentos. Configuración conserva copias de seguridad y permite exportar la recuperación anterior a la actualización. No borrar datos locales para actualizar. No declarar estable hasta validar los dispositivos reales y obtener aprobación.

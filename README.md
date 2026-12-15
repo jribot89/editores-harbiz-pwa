@@ -1,9 +1,7 @@
-# Editores Harbiz v6.10.0 — Candidata
+# Editores Harbiz v6.10.1 — Candidata
 
-Programas y Workouts con autoguardado distribuido, bibliotecas y exportación JSON/PDF. No publicada ni validada como estable.
+Interfaz clara y sincronización separada por operaciones sobre v6.10.0. No publicada ni validada como definitiva.
 
-Lee [Guía](Guia-v6.10.0.md), [Informe](Informe-v6.10.0.md), [Documentación técnica](DOCUMENTACION-TECNICA.md) y [Especificación visual](IDENTIDAD-VISUAL-v6.10.0.md).
+Consulta [Guía](Guia-v6.10.1.md), [Informe](Informe-v6.10.1.md) y [Documentación técnica](DOCUMENTACION-TECNICA.md). Las pruebas físicas de Safari/PWA y autorización del cliente OAuth están pendientes.
 
-Para actualizar manualmente, sustituye juntos index.html, harbiz-sw.js, harbiz.webmanifest e iconos con los de esta carpeta y añade/sustituye la documentación. No publiques sin aprobar primero la candidata. Mantén la configuración laboral existente.
-
-No se reactivan actualizaciones automáticas de librerías Harbiz. No se incluyen funciones TXT ni herramientas de sustitución masiva.
+Subir manualmente todos los archivos de esta carpeta sustituyendo los homónimos. No borrar datos locales para actualizar. La fuente Inter está incrustada; su licencia está en Inter-OFL.txt.
