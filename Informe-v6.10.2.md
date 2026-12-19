@@ -1,6 +1,49 @@
-# Editores Harbiz v6.10.2-rc1 — Informe de estabilidad
+# Editores Harbiz v6.10.2-rc2 — Informe de correcciones
 
 Fecha: 18 de diciembre de 2026. Estado: candidata para validación manual; no publicada. Alcance exclusivo: estabilidad de scroll, foco y edición. No hay renovación estética ni evolución multiusuario en esta revisión.
+
+## Ampliación rc2 — 19 de diciembre de 2026
+
+Se continúa sobre la candidata rc1 de este espacio, sin descargar otra base ni publicar. Se conserva una copia completa de sus archivos públicos dentro del respaldo. Sigue utilizándose la misma rama local. La versión comercial permanece 6.10.2; identificación interna 6.10.2-rc2 y caché `harbiz-shell-v6.10.2-20261219-rc2@<ruta>`.
+
+### ETag: causa técnica y corrección
+
+El aviso aportado por Juan coincide exactamente con la comprobación de document691: al actualizar un archivo existente, se exige `response.headers.get('etag')`. Se reprodujo el bloqueo de la base eliminando esa cabecera en el simulador y llamando al escritor original dos veces sobre el mismo archivo. Esto acredita la causa del bloqueo en el código; no acredita el motivo por el que la respuesta real del navegador no incluía/exponía la cabecera, que no se ha capturado en directo.
+
+La referencia oficial de Google indica que `Files.etag` está en API v2 y no en el JSON de v3. La aplicación confundía ausencia de una cabecera accesible con imposibilidad absoluta de actualizar con precondición. Las pruebas previas simulaban siempre ETag en cabecera, por lo que omitían el caso observado.
+
+`drive-guard.js` centraliza una vía alternativa: si v3 no presenta ETag, obtiene por ID una única respuesta v2 que contiene ETag y metadatos de esa misma revisión. Traduce nombre, padres, papelera y propiedades públicas/privadas a los contratos internos actuales. La escritura protegida se realiza con If-Match y **en v2 también**: PUT multipart para JSON/PDF, PATCH para metadatos. No se envía un ETag obtenido con v2 a una escritura v3. No se sustituye por fechas, un UUID de revisión, comodines ni una escritura incondicional.
+
+Se conservan las comprobaciones previas de identidad, ubicación, revisión y contenido; las verificaciones posteriores leen el archivo guardado con v3 como antes. Se preservan las propiedades ajenas a la modificación y los bytes binarios del PDF. El control se aplica a borradores/JSON, PDF, plantillas, movimiento/renombrado y papelera, incluyendo el escritor antiguo conservado para compatibilidad. Si tampoco hay ETag válido en v2, se conserva el bloqueo seguro y los cambios locales. Un cambio concurrente debe producir HTTP 412; no se reintenta como escritura sin condición.
+
+Pruebas nuevas: **24 comprobaciones de integración con Drive simulado sin ETag v3**, incluidas creación/actualización, IDs conservados, plantillas, PDF, traslados, papelera, conflicto entre lectura/escritura y ETag ausente también en v2; todas satisfactorias. **9 comprobaciones unitarias** del adaptador, incluyendo conservación exacta de bytes no ASCII de un PDF, propiedades privadas/públicas, IDs incorrectos, ETag inválido y errores HTTP; satisfactorias.
+
+Fuentes oficiales consultadas:
+
+- https://developers.google.com/workspace/drive/api/reference/rest/v2/files — campo etag y estructura de metadatos.
+- https://developers.google.com/workspace/drive/api/guides/v2-to-v3-reference — Files.etag no tiene equivalente JSON en v3.
+- https://developers.google.com/workspace/drive/api/reference/rest/v2/files/update — actualización multipart con PUT, semántica parcial e historial.
+
+La vía alternativa es candidata: falta verificar desde el origen real de la PWA que OAuth, CORS, el ETag JSON y la precondición se comportan como espera el adaptador. No se ha escrito en Drive real ni se afirma solucionada la sincronización en dispositivos físicos.
+
+### Variaciones de A1–C1 y elección de sustitución
+
+En la grabación se observan valores distintos en Objetivos de semanas posteriores en B1/C1; otros ejercicios reflejan la escritura de semana 1. El código detiene la propagación de un campo al encontrar una máscara `row.overrides[semana][campo]`. Es coherente con variaciones propias o semanas independizadas. Sin el JSON de ese documento no puede demostrarse qué acción creó cada máscara; no se han modificado ni inferido automáticamente sus datos privados.
+
+Juan eligió expresamente **conservar las variaciones y permitir decidir cuándo sustituirlas**. `week-choice.js` añade esa elección dentro del menú ⋯ semanal existente, sin nuevos controles permanentes en las tablas. El diálogo permite escoger un ejercicio, un dato, origen y destinos explícitos. Solo se reemplaza ese campo en esas celdas, manteniendo las máscaras y las barreras hacia la siguiente semana. Los datos vacíos e independientes no se sustituyen. Cancelar o no elegir destinos no modifica el programa. No se fuerza la propagación global ni se eliminan excepciones existentes.
+
+Se han realizado **7 comprobaciones en Chromium y 7 en WebKit** de la opción: reproducción de herencia y variaciones, cancelación, selección obligatoria, sustitución limitada, conservación del vaciado y persistencia de datos/máscaras en borrador local y JSON; satisfactorias.
+
+### Resultado acumulado y alcance de las pruebas
+
+La entrega registra **353 comprobaciones satisfactorias**, cero fallidas en las ejecuciones finales. Incluye las 306 comprobaciones de rc1 y las 47 nuevas de rc2 (24 + 9 + 14). Se repitieron con rc2 las suites de edición, PWA offline, autoguardado local, colas, datos, modelos, herencia, paneles, herramientas y plantillas; la regresión PDF estructural/binaria de rc1 se conserva como evidencia previa, no como una ejecución nueva de rc2. El motor de generación de PDF no se ha modificado.
+
+Las 74 operaciones de escritura instrumentadas repetidas mantienen máximo desplazamiento medido de 0 px. La prueba de Workouts ahora espera el selector de destino que indica que sus controles iniciales están montados. En un intento iniciado antes de terminar ese montaje se observó un cambio de altura de 127 px al aparecer controles de arranque; este escenario de escritura durante la inicialización temprana **no está corregido ni cubierto por la cifra 0 px**. Queda anotado para comprobarlo en la siguiente validación de arranque. No se oculta un bloqueo de Drive como una prueba de éxito real.
+
+Pendientes: Drive/OAuth/CORS reales, conflicto real entre dispositivos, macOS/Safari/Chrome físicos, iPhone/iPad/Android, instalación de PWA y zoom nativo. WebKit Linux y pantallas táctiles emuladas no equivalen a esos dispositivos. La candidata no se considera definitiva y no se ha publicado.
+
+Los siguientes apartados conservan el diagnóstico y las pruebas de la corrección de scroll original rc1, como historial de esta misma versión.
+
 
 ## Base, respaldo y aislamiento
 

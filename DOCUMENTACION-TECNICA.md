@@ -1,3 +1,15 @@
+# Revisión v6.10.2-rc2
+
+Desde desarrollo ejecutar `python harbiz612/build.py`: parte de base.html verificado, aplica editing.js y al final guard-build.py. Este último incorpora drive-guard.js y week-choice.js. No requiere dependencias adicionales para ejecutar el HTML.
+
+Drive: usar respuesta v3 si ofrece ETag; de lo contrario leer metadatos/ETag por ID en v2. La escritura v2 preserva If-Match, metadatos y bytes multipart. No se rebaja la protección a una comparación previa de fechas ni a una escritura sin condición. El adaptador solo transforma escrituras marcadas como v2; las creaciones v3 conservan su flujo existente. No se amplían scopes.
+
+La elección de copia es exclusivamente por sessionId, rowId, campo y destinos explícitos. Conserva máscaras, barreras y datos no seleccionados. Se accede desde el menú semanal existente; no sustituye la herencia automática.
+
+Pruebas: mock-drive.js es el simulador inicial; mock-drive-no-etag.js añade cabeceras ausentes, ETag JSON y precondición/race. guard-unit.cjs verifica traducciones y binarios; week-choice-tests.cjs verifica modelo/UI en ambos motores. Los resultados son simulados para Drive. Leer las limitaciones detalladas en el informe.
+
+## Documentación conservada de rc1
+
 # Revisión v6.10.2-rc1 — Estabilidad de edición
 
 Base verificada: main 44c9a452, v6.10.1-rc1. El paquete contiene `desarrollo/harbiz612/build.py`, `editing.js`, `base.html`, `base-sw.js` y `base-manifest.json`. Desde desarrollo ejecutar `python harbiz612/build.py`; genera los tres archivos de ejecución en harbiz612/repo. Python/Node no son necesarios para usar la aplicación.

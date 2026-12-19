@@ -1,3 +1,10 @@
+# v6.10.2-rc2 — 19 de diciembre de 2026 — Candidata no publicada
+
+- Alternativa de ETag JSON v2 con escritura condicionada también en v2: borradores, JSON, PDF, plantillas, traslados y papelera. Conserva precondiciones y verificaciones.
+- Menú semanal ⋯: aplicar un dato de un ejercicio a destinos elegidos, conservando variaciones y datos vaciados.
+- 47 comprobaciones nuevas satisfactorias, además de la regresión previa; validación real de Drive y dispositivos pendiente.
+- Se conservan las mejoras de estabilidad rc1.
+
 # v6.10.2-rc1 — 18 de diciembre de 2026 — Candidata no publicada
 
 - Corrección reproducida de saltos durante la escritura: calendario y paneles de bloques actualizados selectivamente.

@@ -1,10 +1,20 @@
-# Editores Harbiz v6.10.2-rc1 — Guía de revisión
+# Editores Harbiz v6.10.2-rc2 — Guía de revisión
 
-Candidata del 18 de diciembre de 2026. Corrige la estabilidad de la edición sobre la última revisión de main comprobada, v6.10.1-rc1 (44c9a452). No está publicada ni autorizada como versión definitiva.
+Candidata del 19 de diciembre de 2026. Corrige la estabilidad de la edición sobre la última revisión de main comprobada, v6.10.1-rc1 (44c9a452). No está publicada ni autorizada como versión definitiva.
+
+## Novedades de rc2
+
+**Guardado en Drive:** se corrige el bloqueo «Drive no expuso ETag» cuando esa cabecera no está disponible en el navegador. La vía alternativa obtiene el ETag del JSON de Drive API v2 y realiza la actualización condicionada también con v2. No se suprime la comprobación de conflictos ni se amplían permisos. La integración con Drive real sigue pendiente de validación.
+
+Conserva los borradores locales. Después de probar esta candidata desde el origen web correspondiente y conectar Google si fuera necesario, utiliza «Reintentar» en la operación afectada. No es necesario borrar el archivo original, duplicar el programa ni vaciar los datos del sitio. El HTML local no permite acreditar el guardado real en Drive.
+
+**Variaciones semanales:** el comportamiento automático sigue respetando los datos propios de cada semana. Para sustituir un dato concreto, pulsa «⋯» junto a Semana X, después «Aplicar un dato a otras semanas…». Elige ejercicio, dato (Series, Objetivos, Recuperaciones o Instrucciones) y semanas de destino. Los destinos comienzan sin seleccionar. La operación sustituye únicamente ese dato en el ejercicio y semanas elegidos. No cambia ejercicios, programación, prioridades, superseries, circuitos ni los demás datos. Los datos vaciados que están marcados como independientes permanecen protegidos.
+
+Esto responde a la elección de conservar las variaciones y permitir decidir cuándo reemplazarlas. No se han restablecido masivamente las máscaras de herencia de los documentos existentes. En la grabación no es posible ver esas máscaras internas; se reproduce el comportamiento con documentos de prueba equivalentes, no con el JSON privado del programa mostrado.
 
 ## Probar el HTML
 
-Abre `Editores-Harbiz-v6.10.2.html` en el navegador para comprobar la edición. El archivo incluye ambos editores. No es necesario instalar Python o Node para utilizarlo. Conserva tus exportaciones y borradores antes de las pruebas.
+Abre `Editores-Harbiz-v6.10.2-rc2.html` en el navegador para comprobar la edición. El archivo incluye ambos editores. No es necesario instalar Python o Node para utilizarlo. Conserva tus exportaciones y borradores antes de las pruebas.
 
 La autorización de Google y el Service Worker requieren un origen web admitido: el HTML abierto como archivo local sirve para comprobar edición y exportaciones locales, pero no sustituye la prueba de Drive/PWA en HTTPS. Utiliza documentos ficticios para estas comprobaciones.
 
@@ -42,7 +52,7 @@ Tras aprobar la candidata, sube el **contenido** de `publicar/` a la raíz del r
 
 No subas `respaldo/`, `desarrollo/`, `pruebas/` ni el parche a la raíz pública. No hace falta eliminar los documentos históricos del repositorio.
 
-La candidata utiliza la caché `harbiz-shell-v6.10.2-20261218-rc1@<ruta>`. Usa el procedimiento existente «Guardar y actualizar» cuando se ofrezca la actualización. Comprueba que la versión cargada sea 6.10.2-rc1 y que los borradores locales sigan disponibles. No borres IndexedDB ni los datos del sitio para actualizar.
+La candidata utiliza la caché `harbiz-shell-v6.10.2-20261219-rc2@<ruta>`. Usa el procedimiento existente «Guardar y actualizar» cuando se ofrezca la actualización. Comprueba que la versión cargada sea 6.10.2-rc2 y que los borradores locales sigan disponibles. No borres IndexedDB ni los datos del sitio para actualizar.
 
 ## Recuperación de la revisión anterior
 
