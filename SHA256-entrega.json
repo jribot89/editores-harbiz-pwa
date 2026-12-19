@@ -1,18 +1,14 @@
 {
-  "Informe-v6.5.8.md": {
-    "bytes": 5042,
-    "sha256": "1580453c27f175c260888fdcceb944acf756154897db1ec8663d79c36beecacc"
-  },
-  "Guia-v6.5.8.md": {
-    "bytes": 2414,
-    "sha256": "4cef664f53806b3de4a628616d0d68ca350813dbab6d94aa3804cde823c43682"
-  },
-  "Editores-Harbiz-v6.5.8.html": {
-    "bytes": 505331,
-    "sha256": "0a8a3231c926df05555a1e026730ec43bb99b4035691d5ff1231662e44348589"
-  },
-  "Editores-Harbiz-v6.5.8-PWA.zip": {
-    "bytes": 3781617,
-    "sha256": "ebe849d8bd4d57289831bc8f7e292103f192a8473b003d260378ae060740594c"
-  }
+  "index.html": "fe71e19c90e3a6a0850b5f2c33fa71aee345ef25b3eb7b6192d15157a0a177e9",
+  "harbiz-sw.js": "4508c9f509250d236172c962c9f9c880ee44f0f90a35f188526c88808a92da7c",
+  "harbiz.webmanifest": "e588e42a862282e6cdcf470cbff6de9388f44744c26ec1d57f4d783ae0bebf8d",
+  "harbiz-icon-192.png": "8062060f936d7a9f3b5733983fbd542978d22d15287bc4a06b1106dd6d6f8d06",
+  "harbiz-icon-512.png": "00319747a2f103859532cba57e47e6010daa2e9d540708d9da37a163e64665cb",
+  "Inter-OFL.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+  "README.md": "3f1016c0df5e91bee375fe79c4ab988c023024afd756c69319a0e6385cdaf0b6",
+  "CHANGELOG.md": "6cfae1bda6be1b87cd57d415b7aabdb99a6f3c33c336a05a9aa8434dd0b9e66b",
+  "VERSION-VIGENTE.md": "aeaf93da2b1a41a9b1b324a544e15d67393f0d8d6de84659dcdf21c23f34b1d9",
+  "DOCUMENTACION-TECNICA.md": "9ef2768fad235555163bbabd245ac8ec2fe0a34b389bc3818a7e8b75480544ea",
+  "Guia-v6.10.2.md": "a3b62d257bb8975232e7488f4720d41170fa8a0764b1f2e6679ce75b6c46605b",
+  "Informe-v6.10.2.md": "5c722c45373e9518583eb0a4bfb5a674f4b75f1958055910075fd791c78c9a43"
 }

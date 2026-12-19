@@ -1,3 +1,15 @@
+# Revisión v6.10.2-rc1 — Estabilidad de edición
+
+Base verificada: main 44c9a452, v6.10.1-rc1. El paquete contiene `desarrollo/harbiz612/build.py`, `editing.js`, `base.html`, `base-sw.js` y `base-manifest.json`. Desde desarrollo ejecutar `python harbiz612/build.py`; genera los tres archivos de ejecución en harbiz612/repo. Python/Node no son necesarios para usar la aplicación.
+
+La firma de render del calendario solo representa su topología. Cambiar el nombre actualiza sus etiquetas, conservando el contenedor. Los paneles de ejecución se conservan para cambios de valores. La validación visual derivada se aplaza durante input/textarea sin aplazar el guardado ni la validación real de exportación. `HarbizEdit612` agrupa actualización de paneles, conservación del área del calendario y revelado condicional para navegación explícita.
+
+Las operaciones estructurales conservan el desplazamiento horizontal, semana móvil y selección; se retira la compensación scrollBy redundante. No se desactiva el scroll de la página. La restricción de scroll anchoring se limita al calendario dinámico y no oculta contenido. Al redimensionar se libera su altura conservada.
+
+No se cambia IndexedDB, formato JSON, OAuth, colas ni diseño PDF. El Service Worker conserva la estrategia anterior y solo cambia identificación/cache. Consultar Informe-v6.10.2.md para medidas y límites.
+
+## Documentación conservada de la revisión base
+
 # Documentación técnica — v6.10.1-rc1
 
 Desde `desarrollo`, ejecutar `python work6101/build.py`. El constructor usa exclusivamente el HTML v6.10.0 publicado verificado, los módulos de esta revisión y el shell respaldado. No depende de work610 de la sesión original para construir. La ejecución pública necesita únicamente el HTML y shell PWA; no requiere Node/Python.

@@ -1,7 +1,7 @@
-# Editores Harbiz v6.10.1 — Candidata
+# Editores Harbiz v6.10.2-rc1 — Candidata
 
-Interfaz clara y sincronización separada por operaciones sobre v6.10.0. No publicada ni validada como definitiva.
+Corrección de estabilidad de edición sobre main v6.10.1-rc1 (44c9a452). No publicada ni aprobada como definitiva. Sin cambios estéticos.
 
-Consulta [Guía](Guia-v6.10.1.md), [Informe](Informe-v6.10.1.md) y [Documentación técnica](DOCUMENTACION-TECNICA.md). Las pruebas físicas de Safari/PWA y autorización del cliente OAuth están pendientes.
+Consulta [Guía](Guia-v6.10.2.md), [Informe](Informe-v6.10.2.md) y [Documentación técnica](DOCUMENTACION-TECNICA.md). Las pruebas automatizadas de Chromium/WebKit, recuperación offline y regresión son satisfactorias; faltan dispositivos físicos y Google Drive real con esta candidata.
 
-Subir manualmente todos los archivos de esta carpeta sustituyendo los homónimos. No borrar datos locales para actualizar. La fuente Inter está incrustada; su licencia está en Inter-OFL.txt.
+Tras autorizarla, sustituir conjuntamente los archivos homónimos de publicar. No vaciar datos del sitio ni IndexedDB.

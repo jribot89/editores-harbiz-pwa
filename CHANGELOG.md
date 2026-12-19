@@ -1,3 +1,11 @@
+# v6.10.2-rc1 — 18 de diciembre de 2026 — Candidata no publicada
+
+- Corrección reproducida de saltos durante la escritura: calendario y paneles de bloques actualizados selectivamente.
+- Preservación del foco, selección, desplazamiento de tablas y semana móvil.
+- Navegación automática solo cuando el campo de destino necesita mostrarse.
+- 306 comprobaciones automatizadas satisfactorias; 74 operaciones de escritura con desplazamiento observado de 0 px. Ocho PDF idénticos a la referencia anterior.
+- Pendientes dispositivos físicos y Drive real. No cambia la identidad visual ni el esquema de datos.
+
 # v6.10.1-rc1 — 15/12/2026 — Candidata
 
 Colas independientes con prioridad al activo, errores por operación, token vigente, timeout/reintentos limitados, diagnóstico, tipografía Inter offline y tema claro. PDF oscuro conservado byte a byte. OAuth PWA/iOS real pendientes. No publicada.
