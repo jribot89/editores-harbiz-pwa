@@ -146,3 +146,14 @@ El panel móvil independiente se descartó por preferencia del usuario. No forma
 - Paginación adaptativa antes de las páginas de entrenamiento; cálculo de fechas natural.
 - No se cambia el modelo JSON, el editor, la sincronización ni el diseño de las páginas de sesión.
 - Caché de la PWA rc3. Sin publicar.
+
+### RC3 — gestión de semanas
+- Añadir workout: biblioteca, crear nuevo o cancelar; cabeceras semanales.
+- Copiar, pegar y vaciar una semana con confirmación y copia independiente.
+- Propagación manual de cada campo a todas las posteriores activas; protección de vaciadas/desactivadas.
+- Duplicar workout completo con ID independiente; conservar duplicación de apariciones.
+- Compilación y caché rc3-semanas; candidata sin publicar.
+
+### RC3 — cabeceras semanales compactas
+- Contador de series y día(s) en una misma línea cuando hay espacio suficiente; solo CSS del editor independiente.
+- Nueva caché rc3-semanas-compacto. Sin publicar.

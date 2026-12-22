@@ -57,3 +57,9 @@ Los resultados de Drive real son del conector, no del cliente OAuth publicado. N
 
 ## RC3 · PDF de Programas
 La modificación está acotada al modelo de portada y a `calendar610`, al envoltorio de `HarbizPdf691.prepare` y a la elección de orientación/MediaBox cuando existe `page.schedules`. La lista de apariciones sale de `sessionsForWeek` sin modificar el motor de planificación. Las páginas de sesión conservan el pipeline de rc2. El calendario usa fechas UTC con lunes como origen, evitando efectos de horario de verano, y distingue meses por la diferencia de meses desde el inicio. La paginación mide nombres con Canvas, ajusta tamaño de texto entre 22 y 16 unidades (aprox. 11–8 pt), y conserva el orden. Las anotaciones PDF usan la clave semana:día:ID y el índice real posterior a paginación. Paleta de sesión independiente de la de bloques. No se toca la estructura JSON ni Drive.
+
+### RC3: programación semanal
+`HarbizWeeks611` gestiona copias profundas, vaciado, destino de propagación y marca opcional `executionWeeks[w].cleared611` (sin migración masiva ni nuevo esquema). `weekUnscheduled` sigue representando la programación de días. Las marcas históricas de override dejan de bloquear valores activos durante la edición manual. `Harbiz65.setBlock` conserva la configuración ajena a la propiedad editada; los remapeos de identificadores internos preservan descansos por ejercicio. El portapapeles es exclusivamente temporal, por sesión en edición, y nunca se sincroniza. Se conserva la transacción independiente del editor y el almacenamiento preexistente. Build `6.11.0-rc3-semanas`.
+
+### Compilación rc3-semanas-compacto
+Ajuste exclusivamente CSS de .week-heading, .week-title691, .series-total657 y .week-days. Se conserva todo el JavaScript. Caché renovada.

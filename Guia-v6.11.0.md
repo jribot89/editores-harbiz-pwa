@@ -48,3 +48,18 @@ En Programas, selecciona «Programa completo» y exporta el PDF como siempre. El
 El intervalo usa semanas naturales: si escoges un miércoles, la primera semana empieza el lunes de esa semana, tal como acordamos para el programador. Las semanas desactivadas/vaciadas no muestran sus sesiones. El número de hojas de calendario se ajusta al contenido; cuatro semanas de carga normal caben en la primera. Pueden necesitarse hojas adicionales si hay muchas sesiones o textos largos. Si ni siquiera un nombre de sesión cabe a la escala mínima, se informa en vez de recortarlo.
 
 Los nombres están directamente identificados por su color en las tarjetas; no hace falta una leyenda aparte que duplique la información.
+
+## Gestión de semanas de un Workout (misma candidata rc3)
+
+1. En el programador pulsa **Añadir workout**. Selecciona **Insertar workout guardado** (abre la biblioteca y revisas la copia antes de incorporarla) o **Crear nuevo workout** (vacío, con todas las semanas del programa). **Cancelar** no cambia el programa.
+2. En el editor independiente, cada columna empieza con **SEMANA X**, el menú ⋯ y el total de series. En móvil se mantiene el selector de semana existente.
+3. En ⋯ puedes **Vaciar semana**, **Copiar semana** o **Pegar semana**. Vaciar exige confirmación; Copiar no modifica datos. Pegar está desactivado sin copia; se pide confirmación si el destino tiene datos. El portapapeles temporal pertenece a ese Workout.
+4. Si editas manualmente una serie, objetivo, descanso o instrucción semanal, cambia solo ese campo en esa semana y en todas las posteriores activas, aunque sus valores fueran distintos. Para crear una progresión, trabaja de la semana 1 hacia la última.
+5. Una semana expresamente vaciada o desactivada queda protegida al editar semanas anteriores. Puedes reactivarla introduciendo cargas o pegando otra semana (si estaba desprogramada, asigna también sus días). Pegar datos no cambia por sí solo ninguna otra semana. Un vaciado individual sigue protegiendo la fila afectada.
+6. Para duplicar todas las semanas de un Workout, abre ⋯ en su tarjeta del calendario y elige **Duplicar workout completo**. La opción de duplicar una sola aparición se conserva.
+7. Pulsa **Guardar sesión** para incorporar los cambios al programa. **Volver al programador** permite descartarlos. El PDF conserva el calendario A4 vertical.
+
+Ejemplo: si las series son 3/3/3/3, cambia la semana 1 a 4 → 4/4/4/4; la semana 2 a 5 → 4/5/5/5; la semana 3 a 6 → 4/5/6/6; la semana 4 a 3 → 4/5/6/3. Si vacías la semana 2 y editas la semana 1 a 7, resulta 7/vacía/7/7.
+
+### Cabeceras compactas
+En cada semana, el total de series está a la izquierda y el campo Día(s) a la derecha, debajo del título. La programación de días se mantiene sin cambios.
