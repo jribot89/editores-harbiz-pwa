@@ -157,3 +157,9 @@ El panel móvil independiente se descartó por preferencia del usuario. No forma
 ### RC3 — cabeceras semanales compactas
 - Contador de series y día(s) en una misma línea cuando hay espacio suficiente; solo CSS del editor independiente.
 - Nueva caché rc3-semanas-compacto. Sin publicar.
+
+## v6.11.0-rc3 — Casilla de plantilla (22/12/2026)
+
+- Casilla desmarcada por defecto junto a Guardar sesión. Tras confirmar el guardado, abre el formulario existente de plantillas de Workout, con la semana de edición seleccionada. Cancelar ese formulario no deshace el guardado de la sesión.
+- Se conserva el resto de la interfaz y del comportamiento; se actualiza exclusivamente la revisión de caché PWA para entregar el cambio.
+- Comprobado en Chromium a 1440 y 390 px, almacenamiento local de plantilla, cancelación, regresión de semanas protegidas y funcionamiento offline. No se ha comprobado sincronización real con Drive.

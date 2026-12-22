@@ -63,3 +63,7 @@ Ejemplo: si las series son 3/3/3/3, cambia la semana 1 a 4 → 4/4/4/4; la seman
 
 ### Cabeceras compactas
 En cada semana, el total de series está a la izquierda y el campo Día(s) a la derecha, debajo del título. La programación de días se mantiene sin cambios.
+
+### Guardar sesión también como plantilla de Workout
+
+Marca la casilla junto a Guardar sesión y pulsa el botón habitual. Tras guardar la sesión, confirma nombre, clasificación y contenido en el formulario habitual de la biblioteca. Puedes cancelar ese formulario sin perder la sesión guardada. La casilla empieza desmarcada para cada edición.
