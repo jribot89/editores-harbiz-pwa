@@ -130,3 +130,10 @@ El panel móvil independiente se descartó por preferencia del usuario. No forma
 - Editor de sesiones independiente, nueva sesión e inserción de Workouts provisional.
 - Confirmación explícita de guardado/descarte; recuperación local separada del programa confirmado.
 - Navegación existente, colores de bloques, prioridades y herramientas de calendario conservados.
+
+## 6.11.0-rc2 — Corrección del desplazamiento del calendario
+
+- El contenedor horizontal deja pasar el desplazamiento vertical de la rueda al documento.
+- Los gestos de rueda/trackpad con predominio vertical y pequeña componente horizontal se dirigen al documento, sin desplazar el calendario lateralmente.
+- Los gestos horizontales, pulsaciones modificadoras y el arrastre de tarjetas mantienen su comportamiento.
+- Nuevo identificador de build y caché PWA para cargar la corrección.

@@ -1,4 +1,4 @@
-# Editores Harbiz v6.11.0 · candidata rc1
+# Editores Harbiz v6.11.0 · candidata rc2
 
 **No publicada.** Parte de v6.10.2-rc2 (main a0988694f2ea8cd29c49c0b20522e9828dffff5a).
 

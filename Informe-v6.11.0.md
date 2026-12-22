@@ -1,4 +1,4 @@
-# Informe de versión candidata v6.11.0-rc1 — 22/12/2026
+# Informe de versión candidata v6.11.0-rc2 — 22/12/2026
 
 ## Base y alcance
 
@@ -62,3 +62,20 @@ Capturas de escritorio y viewport móvil en `pruebas/`.
 - pruebas/: capturas con datos sintéticos.
 
 Sustituir todos los archivos de publicar/ juntos después de autorización y validación. Ver la guía para revertir. No se ha publicado automáticamente.
+
+## Corrección adicional rc2: scroll sobre los días y tarjetas
+
+Diagnóstico reproducido en Chromium a 900 y 390 px: la regla original `overscroll-behavior:contain` bloqueaba la propagación vertical cuando el calendario requería desplazamiento horizontal. La rc1 sobrescribía únicamente el eje X, dejando Y contenido. En 1440 px, donde el calendario cabía horizontalmente, el fallo no se reprodujo en ese mismo navegador.
+
+Solución: `overscroll-behavior:contain auto!important` conserva la gestión horizontal y devuelve la vertical al documento. Una segunda prueba de rueda diagonal (15 px horizontales, 240 verticales) mostró un bloqueo de desplazamiento vertical incluso con el CSS corregido; un manejador acotado a eventos cancelables de rueda con predominio vertical y componente horizontal redirige esa delta al documento. No intercepta la rueda puramente vertical, los gestos principalmente horizontales ni los eventos con Ctrl/Meta/Shift.
+
+Pruebas reales automatizadas en Chromium Linux headless:
+- Antes: rueda vertical de 320 px sin desplazamiento sobre tarjeta y celda vacía a 900 px; mismo bloqueo sobre tarjeta a 390 px.
+- Después: avance de 320 px, retroceso de 200 px y avance diagonal de 240 px, sobre tarjeta y celda vacía a 900 y 1440 px; sobre tarjeta a 390 px.
+- Desplazamiento horizontal local a 390 px: avance de 260 px, sin cambio vertical.
+- Regresión del calendario/editor a 1440 y 390 px: superada (1/4/6/8/12 semanas, contenido, colores, guardar y descartar, creación contextual).
+- PWA: instalada, caché rc2 y recarga offline verificadas.
+- Trackpad físico de Mac y Safari/iPhone reales no disponibles: se requiere validación manual. El gesto diagonal fue simulado con eventos de rueda de dos ejes.
+- No se ha modificado la programación, el formato de datos, Drive o el PDF. Las limitaciones de validación descritas para rc1 continúan vigentes.
+
+No se publica en GitHub. Se entrega como revisión de la candidata v6.11.0.
