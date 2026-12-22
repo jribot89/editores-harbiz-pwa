@@ -137,3 +137,12 @@ El panel móvil independiente se descartó por preferencia del usuario. No forma
 - Los gestos de rueda/trackpad con predominio vertical y pequeña componente horizontal se dirigen al documento, sin desplazar el calendario lateralmente.
 - Los gestos horizontales, pulsaciones modificadoras y el arrastre de tarjetas mantienen su comportamiento.
 - Nuevo identificador de build y caché PWA para cargar la corrección.
+
+
+## 6.11.0-rc3 — Calendario PDF vertical (candidata)
+- Portada A4 vertical: siete columnas lunes–domingo y bandas de semanas apiladas.
+- Intervalo completo de fechas con ambos años, nombre del cliente y del programa.
+- Cambio de mes por celda, colores constantes por sesión, nombres completos y enlaces.
+- Paginación adaptativa antes de las páginas de entrenamiento; cálculo de fechas natural.
+- No se cambia el modelo JSON, el editor, la sincronización ni el diseño de las páginas de sesión.
+- Caché de la PWA rc3. Sin publicar.

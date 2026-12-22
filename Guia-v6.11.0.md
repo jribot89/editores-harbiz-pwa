@@ -40,3 +40,11 @@ En GitHub sustituye los archivos homónimos de `publicar/` en la raíz Pages; a�
 ## Recuperar v6.10.2
 
 El bundle de respaldo contiene el historial completo y el commit exacto de main. Puedes abrirlo con `git clone Respaldo-v6.10.2-main.bundle` y recuperar los archivos públicos del commit indicado. Conserva los documentos locales y los de Google Drive. No sustituir automáticamente la versión estable.
+
+
+## PDF vertical — revisión rc3
+En Programas, selecciona «Programa completo» y exporta el PDF como siempre. El calendario de portada se distribuye en siete columnas iguales y semanas apiladas, con fechas reales, nombres completos y una banda de color por sesión. Pulsa una sesión para ir a su página de entrenamiento. La primera página y todas las páginas posteriores son A4 verticales. La opción de exportar solo la planificación no tiene páginas de sesión a las que enlazar.
+
+El intervalo usa semanas naturales: si escoges un miércoles, la primera semana empieza el lunes de esa semana, tal como acordamos para el programador. Las semanas desactivadas/vaciadas no muestran sus sesiones. El número de hojas de calendario se ajusta al contenido; cuatro semanas de carga normal caben en la primera. Pueden necesitarse hojas adicionales si hay muchas sesiones o textos largos. Si ni siquiera un nombre de sesión cabe a la escala mínima, se informa en vez de recortarlo.
+
+Los nombres están directamente identificados por su color en las tarjetas; no hace falta una leyenda aparte que duplique la información.

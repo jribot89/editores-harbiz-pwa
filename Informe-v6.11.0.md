@@ -1,4 +1,4 @@
-# Informe de versión candidata v6.11.0-rc2 — 22/12/2026
+# Informe de versión candidata v6.11.0-rc3 — 22/12/2026
 
 ## Base y alcance
 
@@ -79,3 +79,35 @@ Pruebas reales automatizadas en Chromium Linux headless:
 - No se ha modificado la programación, el formato de datos, Drive o el PDF. Las limitaciones de validación descritas para rc1 continúan vigentes.
 
 No se publica en GitHub. Se entrega como revisión de la candidata v6.11.0.
+
+
+## Corrección adicional rc3: portada de calendario A4 vertical
+Base local exacta: HTML v6.11.0-rc2 ya entregado. Se conserva respaldo de rc2 completo y se integra el cambio sin descargar una base anterior. La portada anterior distribuía dos paneles a lo ancho y usaba PDF apaisado; ahora todas las páginas son A4 verticales. Siete columnas iguales, semana centrada en banda, encabezados LUN–DOM, fecha con mes abreviado y fondo alternado según mes. Nombre de cliente y nombre del programa, intervalo con ambos años, mismo logotipo y lema. Los colores identifican directamente los nombres, por lo que se omite una leyenda redundante. No se modifican los datos de planificación, JSON, Drive ni el generador de Workouts.
+
+### Validación técnica real de PDF (Chromium Linux automatizado)
+Se generaron nueve PDFs mediante el motor de producción; el primer caso se exportó además con el botón real (interceptando únicamente la entrega local para evitar Drive). Se validó que ambos resultados fueran idénticos. Datos ficticios. Nueve PDFs, 98 páginas verificadas A4 vertical, 88 destinos internos comprobados por referencia PDF y 266 anotaciones URI de vídeo ficticias verificadas. Se revisaron las diez portadas renderizadas y muestras de página de sesión y de superseries/circuitos. No se abrieron páginas web de vídeo ni se probó interacción en todos los visores/dispositivos.
+
+| Caso | Resultado |
+|---|---|
+| Febrero 2027, cuatro semanas dentro del mes | 1 portada, 12 sesiones |
+| 18 ene–14 feb 2027, nombres largos | 1 portada, 12 sesiones, nombres íntegros |
+| 22 mar–18 abr 2027, cambio a mitad de semana, variación semanal, vaciado y prioridad | 1 portada, 11 sesiones, días/orden verificados |
+| 21 dic 2026–17 ene 2027 | 1 portada, cambio de año |
+| Febrero 2028 bisiesto | 29 FEB presente |
+| Inicio miércoles 20 ene | Calendario desde lunes 18 ene hasta domingo 14 feb (criterio previamente elegido) |
+| Duración 1 semana | 1 portada |
+| Duración 12 semanas | 2 portadas con semanas 1–9 y 10–12 antes de las sesiones, según densidad |
+| Superseries/circuitos (2 semanas) | 1 portada, páginas de sesión con SS, CIR, rondas e instrucciones |
+
+Comparación de regresión contra el PDF generado desde rc2 con el mismo programa: las 12 páginas de entrenamiento son idénticas píxel a píxel, con las mismas anotaciones URI. En programas con más páginas de calendario cambia la numeración, necesariamente. Se conservó la generación directa. La selección de solo portada no crea enlaces a páginas ausentes. La caché rc3 se comprobó instalando el service worker y recargando sin conexión.
+
+### Límites
+- El caso extremo de un nombre que no quepa completo ni en una página produce un error explícito; no se corta contenido. La continuidad de semanas con densidad extraordinaria se implementó pero no se ensayó exhaustivamente.
+- Los nombres largos pueden dividirse dentro de una palabra para conservar todos los caracteres. En programas de inicio no lunes el intervalo refleja la semana natural, no un intervalo móvil de 28 días.
+- No se ha probado Google Drive real, iOS/Safari real ni trackpad físico en esta revisión; nada de ello se modifica aquí. Las validaciones pendientes de las candidatas anteriores siguen pendientes.
+- La revisión visual fue de todas las portadas y muestras de sesión, no de las 98 páginas individualmente; verificación programática de todas las páginas y enlaces sí realizada.
+- No se ha publicado ni fusionado en GitHub. Revisar PDFs y autorizar explícitamente antes de sustituir la versión estable.
+
+Archivos de implementación: index.html, harbiz-sw.js, documentación y versionado. Procedimiento reproducible y pruebas en desarrollo/. Respaldo anterior en respaldo/. Las muestras se entregan por separado.
+
+Regresión rc3 adicional: Chrome/Chromium a 1440 y 390 px, duración variable, calendario, guardar y descartar sesiones, contexto de creación: superada. Prueba de grupos, movimiento de aparición, independencia semanal, vaciado y deshacer: superada. No sustituye la validación real en dispositivos.
