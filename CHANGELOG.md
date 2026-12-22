@@ -123,3 +123,10 @@ Aprobada por Juan y vigente en la PWA habitual. Se conserva íntegra como respal
 ## Revisión anterior llamada 6.5.2 - descartada
 
 El panel móvil independiente se descartó por preferencia del usuario. No forma parte de este desarrollo. El nuevo trabajo vuelve a partir de 6.5.1, según la solicitud posterior de Juan. El historial de Git se conserva.
+
+## 6.11.0-rc1 — 22/12/2026 (candidata)
+
+- Calendario completo, siete días y semanas verticales; datos efectivos por sesión y semana, sin resumen lateral.
+- Editor de sesiones independiente, nueva sesión e inserción de Workouts provisional.
+- Confirmación explícita de guardado/descarte; recuperación local separada del programa confirmado.
+- Navegación existente, colores de bloques, prioridades y herramientas de calendario conservados.

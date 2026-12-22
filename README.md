@@ -1,7 +1,3 @@
-# Editores Harbiz v6.10.2-rc2 — Candidata
+# Editores Harbiz v6.11.0-rc1
 
-Continúa sobre rc1 de este espacio: corrección de scroll, vía alternativa ETag de Drive y elección explícita para aplicar un dato de un ejercicio a otras semanas conservando variaciones. No publicada.
-
-353 comprobaciones registradas satisfactorias; Drive real y dispositivos físicos pendientes. Leer Guia-v6.10.2.md e Informe-v6.10.2.md.
-
-Tras autorización, sustituir conjuntamente archivos de publicar. No vaciar datos del sitio o IndexedDB.
+Versión candidata para revisión manual. Calendario completo de Programas y edición independiente de sesiones. Consulta Guia-v6.11.0.md e Informe-v6.11.0.md. La versión estable no se sustituye sin aprobación.

@@ -49,3 +49,7 @@ El guardado utiliza debounce de 1,4 s; peticiones máximas de 20 s; tres intento
 Las suites son Node/Playwright con Chromium y fixtures sintéticos. API Drive en memoria para probar fallos deterministas. PyMuPDF/Pillow para documentos. Se incluyen package.json y scripts; las copias portables ajustan la ruta original al directorio de trabajo. Instalar dependencias de desarrollo antes de ejecutar. Algunas suites PDF de comparación requieren los ejemplos y el directorio baseline incluido.
 
 Los resultados de Drive real son del conector, no del cliente OAuth publicado. No confundirlos con pruebas de iOS/PWA. Consulta Informe-v6.10.1.md para pendientes y recuperación.
+
+## v6.11.0-rc1 — Edición de sesión
+
+`session611.js` se integra en el editor de Programas. `begin611` captura la base y crea una copia profunda. `save()` escribe durante la edición exclusivamente en `harbiz-session-recovery-v611`. El DOM del calendario no contiene paneles activos de edición. `HarbizSession611` intercepta la captura general mientras se edita; `commit611` solicita persistencia en IndexedDB y verifica el contenido antes de confirmar. `finish611` vuelve a la vista principal y restaura el scroll. Se conserva el modelo Harbiz65, los IDs, el formato de exportación y la lógica de sincronización de v6.10.2-rc2. Ver el informe para los límites de recuperación y pruebas pendientes.

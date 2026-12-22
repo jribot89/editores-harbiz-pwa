@@ -1,5 +1,5 @@
-# Candidata v6.10.2-rc2
+# Identificación de la entrega
 
-Preparada el 19 de diciembre de 2026 sobre rc1 de este espacio, que partió de main 44c9a452 (v6.10.1-rc1). No publicada. Caché: `harbiz-shell-v6.10.2-20261219-rc2@<ruta>`.
-
-Faltan validación real de Drive y dispositivos, revisión de Juan y autorización de publicación.
+Versión candidata: v6.11.0-rc1 (22/12/2026).
+Base publicada: v6.10.2-rc2, commit a0988694f2ea8cd29c49c0b20522e9828dffff5a.
+Publicación: pendiente de validación y autorización del usuario.
